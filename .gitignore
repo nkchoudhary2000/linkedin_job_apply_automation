@@ -1,0 +1,42 @@
+﻿# Python cache and venv
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dylib
+.python-version
+.venv/
+venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# Logs & runtime state
+state/storage_state.json
+state/applications.db
+state/human_inputs.json
+records/applications.csv
+records/json/
+records/debug_screens/
+records/logs/
+
+# Environment files
+.env
+
+# Playwright artifacts
+playwright-report/
+blob-report/
+trace.zip
+
+# OS files
+Thumbs.db
+.DS_Store

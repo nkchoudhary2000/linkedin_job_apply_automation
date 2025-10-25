@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "linkedin-auto-apply"
+version = "0.1.0"
+description = "LinkedIn Easy Apply automation with human-in-the-loop safeguards"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+playwright = "^1.45.0"
+python-dotenv = "^1.0.1"
+pydantic = "^2.7.4"
+pyyaml = "^6.0.1"
+pandas = "^2.2.2"
+
+[build-system]
+requires = ["poetry-core>=1.7.0"]
+build-backend = "poetry.core.masonry.api"

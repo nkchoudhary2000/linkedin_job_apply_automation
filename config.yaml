@@ -1,0 +1,46 @@
+login:
+  use_storage_state: true          # reuse saved session cookies
+  storage_state_path: "state/storage_state.json"
+  two_fa_enabled: false            # if true, always pause for 2FA
+  login_url: "https://www.linkedin.com/login"
+
+search:
+  keywords: ["Python Developer", "Gen AI", "AI Engineer"]   # list of keywords OR a single search string
+  seniority: ["Mid-Senior level"]  # target levels
+  locations: ["India", "Bangalore", "Benguluru"]             # one or many
+  remote: ["remote", "hybrid", "on-site"]  # allowed modes
+  date_posted: "past_24_hours"     # past_24_hours | past_week | past_month
+  employment_types: ["Full-time"]  # Contract/Part-time/Internship/etc.
+  only_easy_apply: true
+  max_listings: 50                 # cap per run
+
+apply:
+  human_in_loop: true              # pause on every input field
+  pause_message: "Please complete/verify fields, then press ENTER in the terminal to continue."
+  check_resume_attached: true      # try to auto-detect; pause if uncertain
+  cover_letter_behavior: "if_required"  # always | never | if_required
+  per_job_timeout_sec: 180
+  skip_if_screening_questions: false    # if true and questions present, pause instead of skip
+  notes_template: ""               # optional free text appended to logs
+
+dedupe:
+  enable: true
+  lookback_days: 10
+  scope: ["job_id", "company"]     # fields used to determine duplicates
+
+rate_limits:
+  enable: true
+  daily_application_cap: 15
+  min_delay_sec: 3
+  max_delay_sec: 8
+
+logging:
+  csv_path: "records/applications.csv"
+  json_dir: "records/json"
+  run_log_dir: "records/logs"
+  save_job_html_snapshot: false     # if true, save raw HTML snapshot per job
+  verbose: true
+
+debug:
+  screenshot_on_error: true
+  screenshot_dir: "records/debug_screens"
